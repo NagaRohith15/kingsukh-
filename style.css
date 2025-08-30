@@ -1,0 +1,108 @@
+/* ===== Base Styling ===== */
+body {
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+a {
+  transition: all 0.3s ease;
+}
+
+img {
+  object-fit: cover;
+}
+
+/* ===== Header Styling ===== */
+header {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ===== Navigation Menu (Mobile Fix) ===== */
+#navMenu {
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  #navMenu.flex-col {
+    flex-direction: column;
+  }
+  #navMenu a {
+    padding: 0.5rem 1rem;
+    display: block;
+  }
+}
+
+/* ===== Navbar Underline Animation ===== */
+#navMenu a {
+  position: relative;
+  display: inline-block;
+  color: inherit;
+  text-decoration: none;
+}
+#navMenu a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 2px;
+  background: #ec4899; /* Tailwind pink-600 */
+  transition: width 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+#navMenu a:hover::after, #navMenu a.active::after {
+  width: 100%;
+}
+
+/* ===== Room Card Hover ===== */
+.room-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Gallery Image Hover ===== */
+.gallery-img {
+  transition: transform 0.3s ease;
+}
+.gallery-img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Form Inputs ===== */
+form input,
+form textarea {
+  outline: none;
+  border: 1px solid #d1d5db;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+form input:focus,
+form textarea:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.3);
+}
+
+/* ===== Location Banner Enhancement ===== */
+#location {
+  padding: 0 !important;
+  margin: 0 !important;
+  background: #f9fafb;
+}
+#location .w-full iframe {
+  min-height: 350px;
+  height: 45vw;
+  max-height: 500px;
+  border-radius: 0;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+  border: none;
+  display: block;
+}
+#location .max-w-4xl {
+  padding-top: 2.5rem;
+  padding-bottom: 0;
+}
+
+/* ===== Footer ===== */
+footer a:hover {
+  text-decoration: underline;
+}

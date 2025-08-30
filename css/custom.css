@@ -1,0 +1,104 @@
+/* Improved custom styles for Kingsukh Guest House redesign using Bootstrap and Tailwind-inspired design */
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f8f9fa;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('../assets/out.jpg') center center/cover no-repeat;
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  border-radius: 0 0 2rem 2rem;
+  box-shadow: 0 8px 32px rgba(44,62,80,0.12);
+}
+
+.hero-section .btn-primary {
+  background: linear-gradient(90deg, #ffb347 0%, #ffcc33 100%);
+  border: none;
+  font-weight: 700;
+  color: #222;
+  padding: 0.75rem 2.5rem;
+  border-radius: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s, color 0.2s;
+}
+.hero-section .btn-primary:hover {
+  background: linear-gradient(90deg, #ffcc33 0%, #ffb347 100%);
+  color: #111;
+}
+
+.section-header {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: #1a202c;
+  letter-spacing: -1px;
+}
+
+.card {
+  border-radius: 1.25rem;
+  box-shadow: 0 4px 24px rgba(44,62,80,0.08);
+  border: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(44,62,80,0.16);
+}
+
+.card-img-top {
+  border-radius: 1.25rem 1.25rem 0 0;
+  object-fit: cover;
+  height: 220px;
+}
+
+.btn {
+  border-radius: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.footer {
+  background: #222;
+  color: #fff;
+  padding: 2.5rem 0 1.5rem 0;
+  border-radius: 2rem 2rem 0 0;
+  box-shadow: 0 -4px 24px rgba(44,62,80,0.08);
+}
+
+.footer a {
+  color: #ffc107;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.footer a:hover {
+  color: #fff3cd;
+  text-decoration: underline;
+}
+
+@media (max-width: 992px) {
+  .hero-section {
+    min-height: 40vh;
+    text-align: center;
+    border-radius: 0 0 1rem 1rem;
+  }
+  .card-img-top {
+    height: 160px;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-header {
+    font-size: 1.5rem;
+  }
+  .hero-section {
+    min-height: 28vh;
+    padding: 2rem 0;
+  }
+}
